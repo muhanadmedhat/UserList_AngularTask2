@@ -1,0 +1,24 @@
+<mat-card class="example-card" appearance="outlined">
+  <mat-card-header>
+    <mat-card-title>{{username}}</mat-card-title>
+    <mat-card-subtitle>{{role}}</mat-card-subtitle>
+  </mat-card-header>
+  <img mat-card-image [src]="profile" alt="Photo of a Shiba Inu">
+  <mat-card-content>
+    <mat-list role="list">
+  <mat-list-item role="listitem">UserName: {{username}}</mat-list-item>
+  @if(role == "admin"){
+    <mat-list-item role="listitem" [ngStyle]="{'background-color': 'red'}">Role: {{role}}</mat-list-item>
+  }@else if(role == "moderator"){
+    <mat-list-item role="listitem" [ngStyle]="{'background-color': 'yellow'}">Role: {{role}}</mat-list-item>
+  }@else if(role == "user"){
+    <mat-list-item role="listitem" [ngStyle]="{'background-color': 'green'}">Role: {{role}}</mat-list-item>
+  }
+  <mat-list-item role="listitem">Email: {{email}}</mat-list-item>
+  <mat-list-item role="listitem">Age: {{birthDate}}</mat-list-item>
+  <mat-list-item role="listitem">Phone Number: {{phoneNumber}}</mat-list-item>
+</mat-list>
+
+  </mat-card-content>
+  
+</mat-card>

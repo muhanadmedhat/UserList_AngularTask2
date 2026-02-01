@@ -1,0 +1,42 @@
+[
+  {
+    "profilePicture": "https://i.pravatar.cc/150?img=1",
+    "username": "Muhanad Medhat",
+    "role": "admin",
+    "email": "muhanad@example.com",
+    "phoneNumber": 123457890,
+    "birthdate": "2001-05-15"
+  },
+  {
+    "profilePicture": "https://i.pravatar.cc/150?img=2",
+    "username": "Jane Smith",
+    "role": "user",
+    "email": "jane@example.com",
+    "phoneNumber": 987654321,
+    "birthdate": "1995-08-20"
+  },
+  {
+    "profilePicture": "https://i.pravatar.cc/150?img=3",
+    "username": "Bob Johnson",
+    "role": "moderator",
+    "email": "bob@example.com",
+    "phoneNumber": 5551234567,
+    "birthdate": "1988-12-10"
+  },
+  {
+    "profilePicture": "https://i.pravatar.cc/150?img=4",
+    "username": "Alice Williams",
+    "role": "user",
+    "email": "alice@example.com",
+    "phoneNumber": 5559876543,
+    "birthdate": "1992-03-25"
+  },
+  {
+    "profilePicture": "https://i.pravatar.cc/150?img=5",
+    "username": "Charlie Brown",
+    "role": "admin",
+    "email": "charlie@example.com",
+    "phoneNumber": 5551112222,
+    "birthdate": "1985-11-30"
+  }
+]

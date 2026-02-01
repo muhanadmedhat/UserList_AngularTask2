@@ -4,9 +4,9 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "outDir": "./out-tsc/app",
-    "types": [
-      "node"
-    ]
+    "types": [],
+    "resolveJsonModule": true,     // ← Add here
+    "esModuleInterop": true        // ← Add here
   },
   "include": [
     "src/**/*.ts"
